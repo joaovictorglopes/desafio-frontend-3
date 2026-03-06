@@ -1,0 +1,13 @@
+.calculadora{
+  background-color: #262b38;
+  border-radius: 20px;
+  padding: 24px;
+  width: 320px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}

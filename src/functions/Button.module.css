@@ -1,0 +1,39 @@
+.btn{
+    background-color: #3a3f4b;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 18px;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover{
+  background-color:  #3a3f4b;
+}
+
+.btn:active{
+  transform: scale(0.95);
+  background-color: #2e3340;
+}
+
+.operador{
+  background-color: #F97316;
+  color: white
+}
+
+.operador:hover{
+  background-color: #fb8c3a;
+}
+
+.operador:active{
+  background-color: #ea6500;
+}
+
+.wide{
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 24px;
+}

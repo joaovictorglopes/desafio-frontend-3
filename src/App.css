@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #1a1f2e;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

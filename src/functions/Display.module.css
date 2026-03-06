@@ -1,0 +1,20 @@
+.display {
+  background-color: #1A2331;
+  border-radius: 10px;
+  padding: 16px 24px;
+  margin-bottom: 16px;
+  text-align: right;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.value{
+  color:white;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  word-break: break-all;
+}
